@@ -1,0 +1,34 @@
+# CodeGuardian - Code Security Audit Assistant Dependencies
+# Python 3.10+ gereklidir
+
+# LLM Orchestration ve RAG
+langchain
+langchain-community
+langchain-core
+langchain-ollama
+
+# Yerel LLM ve Embedding
+ollama
+
+# Vektör Veritabanı
+chromadb
+
+# AST Parçalama
+tree-sitter
+tree-sitter-python
+tree-sitter-javascript
+tree-sitter-java
+tree-sitter-cpp
+tree-sitter-php
+
+# CLI Framework
+typer[all]==0.9.0
+rich==13.7.0  # Renkli ve güzel terminal çıktıları için
+
+# Yardımcı Kütüphaneler
+pydantic
+pydantic-settings
+python-dotenv
+
+# Dosya İşleme
+pathspec  # .gitignore benzeri filtreleme için
