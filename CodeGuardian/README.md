@@ -482,8 +482,7 @@ Special thanks to these amazing open-source projects:
 ## Support
 
 For issues, questions, or suggestions:
-- Open an [issue](https://github.com/yourusername/codeguardian/issues)
-- Check the [documentation](https://github.com/yourusername/codeguardian/wiki)
+- Open an [issue](https://github.com/HeavyBlue/CodeGuardian/issues)
 - Star the repo if you find it useful!
 
 ## Citation
@@ -495,10 +494,11 @@ If you use CodeGuardian in your research or project, please cite:
   author = {HeavyBlue},
   title = {CodeGuardian: Local RAG-Based Code Security Audit Assistant},
   year = {2026},
-  url = {https://github.com/HeavyBlue/codeguardian}
+  url = {https://github.com/HeavyBlue/CodeGuardian}
 }
 ```
 
 ---
 
 **CodeGuardian - Secure Your Code, Locally!**
+
